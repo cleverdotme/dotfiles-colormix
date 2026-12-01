@@ -1,22 +1,21 @@
 # yaml-language-server: $schema=../_/schema/profile.schema.json
 version: 2
 description: "Classic Powerline / one connected ribbon, text labels, no Nerd icons"
-color: "#89b4fa"
-# The only private-use symbols are standard Powerline arrows and its branch
-# glyph. The last block is always present, even outside a Git repository.
+color: "#2427f5"
 segments:
-  - {text: " dir ", fg: "#14262a", bg: base}
-  - {text: "::showcase_project::", fg: "#14262a", bg: base, bold: true}
+  - {text: " ::hostname::", fg: "#14262a", bg: base, bold: true}
   - {text: " ", bg: base}
-  - {text: "", fg: base, bg: shades.4}
-  - {text: " ctx ", fg: tints.6, bg: shades.4}
-  - {text: "::showcase_context::", fg: tints.6, bg: shades.4}
+  - {text: "\ue0b0", bg: shades.4}
+  - {text: " ::kube_ctx::", fg: tints.6, bg: shades.4}
   - {text: " ", bg: shades.4}
-  - {text: "", fg: shades.4, bg: "#202630"}
-  - {text: " shell ", fg: tints.6, bg: "#202630"}
-  - {text: "", fg: tints.6, bg: "#202630", when: git}
-  - {text: "::git_branch::", fg: tints.6, bg: "#202630", when: git}
-  - {text: "::git_clean::", fg: "#f2cd88", bg: "#202630", when: git}
-  - {text: "", fg: "#202630"}
-  - {text: " !", fg: "#f28b91", when: failed}
-  - {text: " > ", fg: base, bold: true}
+  - {text: "\ue0b0", fg: shades.4, bg: "#202630"}
+  - {text: " ::kube_ns:: ", fg: tints.6, bg: "#202630"}
+  - {text: "\ue0b0", fg: "#202630"}
+  - "@newline@"
+  - {text: "\ue0a0", fg: split.1, when: "git"}
+  - {text: "::git_branch::", fg: tints.6, when: "git"}
+  - {text: "::git_clean::", fg: "#f2cd88", bg: "#202630", when: "git"}
+  - {text: "@newline@", when: "git"}
+  - {text: "! ", fg: "#f28b91", when: "failed"}
+  - {text: "$(date +\"%T\") ", fg: neighbors.7}
+  - {text: "❯", bold: true}
