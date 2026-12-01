@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../_/schema/profile.schema.json
+version: 2
+description: "Stack / ASCII-only two lines: user@context, project and Git above input"
+color: "#89b4fa"
+segments:
+  - {text: "::showcase_user::", fg: base}
+  - {text: "@", fg: "#a8b7cc"}
+  - {text: "::showcase_context::", fg: base}
+  - {text: " ::showcase_project::", fg: tints.6, bold: true}
+  - {text: " (git:", fg: "#a8b7cc", when: git}
+  - {text: "::git_branch::", fg: tints.3, when: git}
+  - {text: "::git_clean::", fg: "#f2cd88", when: git}
+  - {text: ")", fg: "#a8b7cc", when: git}
+  - "@newline@"
+  - {text: "! ", fg: "#f28b91", when: failed}
+  - {text: "$ ", fg: base, bold: true}

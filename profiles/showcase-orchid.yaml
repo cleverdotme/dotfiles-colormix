@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../_/schema/profile.schema.json
+version: 2
+description: "Orchid / violet-to-blue Powerline harmony and a Python-aware second row"
+color: "#c4a0e8"
+# The neighbor rotation followed by a shade is a composable color filter.
+# Reuse the identical chain on both sides of each colored separator.
+segments:
+  - {text: "  ", fg: "#281c38", bg: base}
+  - {text: "::showcase_project::", fg: "#281c38", bg: base, bold: true}
+  - {text: " ", bg: base}
+  - {text: "", fg: base, bg: {transforms: [{filter: neighbors, index: 0}, {filter: shades, index: 4}]}}
+  - {text: "  ", fg: "#f3edff", bg: {transforms: [{filter: neighbors, index: 0}, {filter: shades, index: 4}]}}
+  - {text: "::showcase_context::", fg: "#f3edff", bg: {transforms: [{filter: neighbors, index: 0}, {filter: shades, index: 4}]}}
+  - {text: " ", bg: {transforms: [{filter: neighbors, index: 0}, {filter: shades, index: 4}]}}
+  - {text: "", fg: {transforms: [{filter: neighbors, index: 0}, {filter: shades, index: 4}]}}
+  - {text: " ", fg: base, when: git}
+  - {text: "::git_branch::", fg: tints.5, when: git}
+  - {text: "::git_clean::", fg: "#f2cd88", when: git}
+  - {text: "  ", fg: "#b9dca3", when: "env:VIRTUAL_ENV"}
+  - {text: "::showcase_venv::", fg: "#b9dca3", when: "env:VIRTUAL_ENV"}
+  - "@newline@"
+  - {text: "╰─", fg: base}
+  - {text: " ", fg: "#f28b91", when: failed}
+  - {text: " ❯ ", fg: base, bold: true}

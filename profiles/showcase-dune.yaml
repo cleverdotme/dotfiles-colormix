@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../_/schema/profile.schema.json
+version: 2
+description: "Dune / copper and ink, designed for a warm light terminal background"
+color: "#835630"
+# This profile is intentionally light-theme oriented; it does not change the
+# terminal background. Try it on cream or paper-white rather than a dark theme.
+segments:
+  - {text: "", fg: base}
+  - {text: "  ", fg: "#fff8ed", bg: base}
+  - {text: "::showcase_context::", fg: "#fff8ed", bg: base, bold: true}
+  - {text: " ", bg: base}
+  - {text: "", fg: base}
+  - {text: "   ", fg: "#6b583e"}
+  - {text: "::showcase_project::", fg: "#433c35", bold: true}
+  - {text: "  ", fg: base, when: git}
+  - {text: "::git_branch::", fg: "#655343", when: git}
+  - {text: "::git_clean::", fg: "#9b4719", when: git}
+  - "@newline@"
+  - {text: " ", fg: "#842838", when: failed}
+  - {text: "❯ ", fg: base, bold: true}

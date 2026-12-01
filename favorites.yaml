@@ -1,0 +1,19 @@
+# Base colors saved in "colormix profile edit --web".
+# Commit this file; "colormix sync" shares it with your other machines.
+favorites:
+    - name: Lime
+      color: '#57b342'
+    - name: Aurora mint
+      color: '#7dd3c7'
+    - name: Glacier blue
+      color: '#89b4fa'
+    - name: Ember apricot
+      color: '#f2a66f'
+    - name: Orchid violet
+      color: '#c4a0e8'
+    - name: Dune copper
+      color: '#835630'
+    - name: Rose blush
+      color: '#f2a7b5'
+    - name: calm
+      color: '#38732a'

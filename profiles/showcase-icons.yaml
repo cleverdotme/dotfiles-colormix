@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../_/schema/profile.schema.json
+version: 2
+description: "Icon trail / Nerd icons and plain dividers, no Powerline separators"
+color: "#89b4fa"
+# Nerd icons are labels, not colored-block joins. The branch icon is U+F418,
+# not the Powerline U+E0A0 symbol used by the ribbon examples.
+segments:
+  - {text: " ", fg: base}
+  - {text: "::showcase_project::", fg: tints.6, bold: true}
+  - {text: " | ", fg: base, when: git}
+  - {text: "::git_branch::", fg: tints.3, when: git}
+  - {text: "::git_clean::", fg: "#f2cd88", when: git}
+  - {text: " |  ", fg: "#b1d6b0", when: "env:VIRTUAL_ENV"}
+  - {text: "::showcase_venv::", fg: "#b1d6b0", when: "env:VIRTUAL_ENV"}
+  - {text: " |  ", fg: "#a8b7cc"}
+  - {text: "::showcase_context::", fg: "#a8b7cc"}
+  - {text: " ", fg: "#f28b91", when: failed}
+  - {text: " > ", fg: base, bold: true}

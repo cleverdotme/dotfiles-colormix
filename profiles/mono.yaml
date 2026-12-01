@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../_/schema/profile.schema.json
+version: 2
+color: "#243ff5"
+segments:
+  - {text: "#get_exit !#", fg: tints.2, bg: tones.0, bold: true}
+  - {text: " ::kube_ctx:: ", fg: shades.3, bg: base}
+  - {text: "\ue0b0", bg: lighter.10}
+  - {text: " ::kube_ns:: ", fg: darker.4, bg: lighter.10}
+  - {text: "\ue0b0", fg: lighter.10}
+  - "@space@"
+  - {text: "::get_pwd::", fg: tints.2}
+  - {text: "@newline@", when: "git"}
+  - {text: " \ue0a0::git_branch:: ", fg: lighter.7, bg: 234, when: "git"}
+  - {text: "@space@", when: "git"}
+  - {text: "::git_clean::", fg: 91, bg: 235, when: "git"}
+  - "@newline@"
+  - {text: "$(date +%H:%M:%S)", fg: tints.3, bold: true}
+  - "@space@"
+  - {text: "❯", fg: tints.3}
+  - "@space@"

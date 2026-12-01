@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../_/schema/profile.schema.json
+version: 2
+description: "Status header / ASCII-only three lines with optional Python and Git"
+color: "#89b4fa"
+# Separate identity/environment, working state and input. Optional blocks keep
+# their surrounding labels and delimiters under the same visibility condition.
+segments:
+  - {text: "user=", fg: "#a8b7cc"}
+  - {text: "::showcase_user::", fg: base}
+  - {text: " | context=", fg: "#a8b7cc"}
+  - {text: "::showcase_context::", fg: base}
+  - {text: " | py=", fg: "#b1d6b0", when: "env:VIRTUAL_ENV"}
+  - {text: "::showcase_venv::", fg: "#b1d6b0", when: "env:VIRTUAL_ENV"}
+  - "@newline@"
+  - {text: "project: ", fg: "#a8b7cc"}
+  - {text: "::showcase_project::", fg: tints.6, bold: true}
+  - {text: " | git:", fg: "#a8b7cc", when: git}
+  - {text: "::git_branch::", fg: tints.3, when: git}
+  - {text: "::git_clean::", fg: "#f2cd88", when: git}
+  - "@newline@"
+  - {text: "! ", fg: "#f28b91", when: failed}
+  - {text: "> ", fg: base, bold: true}

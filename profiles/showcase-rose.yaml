@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../_/schema/profile.schema.json
+version: 2
+description: "Rose / soft pink two-line prompt, open space and a small context capsule"
+color: "#f2a7b5"
+segments:
+  - {text: "╭─  ", fg: base}
+  - {text: "::showcase_project::", fg: tints.6, bold: true}
+  - {text: "  ", fg: base, when: git}
+  - {text: "::git_branch::", fg: tints.3, when: git}
+  - {text: "::git_clean::", fg: "#f2cd88", when: git}
+  - "  "
+  - {text: "", fg: shades.4}
+  - {text: " ::showcase_context:: ", fg: tints.6, bg: shades.4}
+  - {text: "", fg: shades.4}
+  - "@newline@"
+  - {text: "╰─", fg: base}
+  - {text: " ", fg: "#f28b91", when: failed}
+  - {text: " ❯ ", fg: base, bold: true}

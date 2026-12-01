@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../_/schema/profile.schema.json
+version: 2
+description: "Compact / ASCII-only single line: project, optional Git, command"
+color: "#89b4fa"
+# No Powerline, Nerd Font icons or other non-ASCII decorations.
+segments:
+  - {text: "::showcase_project::", fg: tints.6, bold: true}
+  - {text: " [git:", fg: base, when: git}
+  - {text: "::git_branch::", fg: tints.3, when: git}
+  - {text: "::git_clean::", fg: "#f2cd88", when: git}
+  - {text: "]", fg: base, when: git}
+  - {text: " !", fg: "#f28b91", when: failed}
+  - {text: " > ", fg: base, bold: true}

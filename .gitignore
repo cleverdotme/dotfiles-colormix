@@ -1,0 +1,7 @@
+
+/_
+/.colormixrc
+/config
+  
+*.bak
+/ssh.local.yaml

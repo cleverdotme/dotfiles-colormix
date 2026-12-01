@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../_/schema/profile.schema.json
+version: 2
+color: "#19ed0e"
+segments:
+  - {text: "#get_exit !#", fg: triadic.1, bold: true}
+  - {text: "[", fg: 242}
+  - {text: "::hostname::", fg: shades.0}
+  - {text: "]", fg: 242}
+  - "@space@"
+  - {text: "::get_username::", fg: shades.0}
+  - "@newline@"
+  - {text: "::get_pwd::", fg: shades.1}
+  - "@space@"
+  - {text: "::git_branch::", fg: neighbors.5, bg: 234}
+  - {text: "::git_clean::", fg: shades.0, bg: 235}
+  - "@newline@"
+  - {text: "$(date +%H:%M:%S)", fg: neighbors.1, bold: true}
+  - "@space@"
+  - "❯"
+  - "@space@"

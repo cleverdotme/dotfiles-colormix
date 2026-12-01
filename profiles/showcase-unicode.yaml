@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../_/schema/profile.schema.json
+version: 2
+description: "Unicode frame / two lines with ordinary box drawing, no patched font"
+color: "#89b4fa"
+# Only ordinary Unicode characters, not private-use Powerline/Nerd glyphs.
+segments:
+  - {text: "╭─ ", fg: base}
+  - {text: "::showcase_project::", fg: tints.6, bold: true}
+  - {text: " │ git:", fg: base, when: git}
+  - {text: "::git_branch::", fg: tints.3, when: git}
+  - {text: "::git_clean::", fg: "#f2cd88", when: git}
+  - {text: " │ py:", fg: "#b1d6b0", when: "env:VIRTUAL_ENV"}
+  - {text: "::showcase_venv::", fg: "#b1d6b0", when: "env:VIRTUAL_ENV"}
+  - "@newline@"
+  - {text: "╰─ ", fg: base}
+  - {text: "× ", fg: "#f28b91", when: failed}
+  - {text: "❯ ", fg: base, bold: true}

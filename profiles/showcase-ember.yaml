@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../_/schema/profile.schema.json
+version: 2
+description: "Ember / apricot rounded capsules with warm, quiet Git details"
+color: "#f2a66f"
+segments:
+  - {text: "", fg: base}
+  - {text: "  ", fg: "#302019", bg: base}
+  - {text: "::showcase_project::", fg: "#302019", bg: base, bold: true}
+  - {text: " ", bg: base}
+  - {text: "", fg: base}
+  - "@space@"
+  - {text: "", fg: shades.4}
+  - {text: "  ", fg: tints.6, bg: shades.4}
+  - {text: "::showcase_context::", fg: tints.6, bg: shades.4}
+  - {text: " ", bg: shades.4}
+  - {text: "", fg: shades.4}
+  - {text: "  ", fg: base, when: git}
+  - {text: "::git_branch::", fg: "#e5cec1", when: git}
+  - {text: "::git_clean::", fg: "#ffd18a", when: git}
+  - "@newline@"
+  - {text: " ", fg: "#f28b91", when: failed}
+  - {text: "❯ ", fg: base, bold: true}

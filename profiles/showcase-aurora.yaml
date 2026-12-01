@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../_/schema/profile.schema.json
+version: 2
+description: "Aurora / mint Powerline ribbon, compact identity and Git snapshot"
+color: "#7dd3c7"
+# Every separator bridges the actual adjacent backgrounds. Conditional Git
+# content stays inside the last, always-present block, so its edges stay valid.
+segments:
+  - {text: "", fg: base}
+  - {text: "  ", fg: "#14262a", bg: base}
+  - {text: "::showcase_user::", fg: "#14262a", bg: base, bold: true}
+  - {text: " ", bg: base}
+  - {text: "", fg: base, bg: shades.3}
+  - {text: "  ", fg: tints.7, bg: shades.3}
+  - {text: "::showcase_project::", fg: tints.7, bg: shades.3, bold: true}
+  - {text: " ", bg: shades.3}
+  - {text: "", fg: shades.3, bg: shades.4}
+  - {text: " ::showcase_context:: ", fg: tints.5, bg: shades.4}
+  - {text: " ", fg: tints.6, bg: shades.4, when: git}
+  - {text: "::git_branch::", fg: tints.7, bg: shades.4, when: git}
+  - {text: "::git_clean::", fg: "#ffd29d", bg: shades.4, when: git}
+  - {text: "", fg: shades.4}
+  - "@newline@"
+  - {text: " ", fg: "#f28b91", when: failed}
+  - {text: "❯ ", fg: base, bold: true}
