@@ -1,20 +1,21 @@
 # yaml-language-server: $schema=../_/schema/profile.schema.json
 version: 2
-color: "#243ff5"
+color: 196
 segments:
-  - {text: "#get_exit !#", fg: tints.2, bg: tones.0, bold: true}
-  - {text: " ::kube_ctx:: ", fg: shades.3, bg: base}
-  - {text: "\ue0b0", bg: lighter.10}
-  - {text: " ::kube_ns:: ", fg: darker.4, bg: lighter.10}
-  - {text: "\ue0b0", fg: lighter.10}
+  - {text: "#get_exit !#", fg: mono.9, bg: tones.0, bold: true}
+  - {text: " ::kube_ctx:: ", fg: tints.8, bg: base}
+  - {text: "\ue0b0", fg: {follow: previous, invert: true}, bg: darker.6}
+  - {text: " ::kube_ns:: ", fg: lighter.10, bg: darker.6}
+  - {text: "\ue0b0", fg: {follow: previous, invert: true}}
   - "@space@"
-  - {text: "::get_pwd::", fg: tints.2}
-  - {text: "@newline@", when: "git"}
-  - {text: " \ue0a0::git_branch:: ", fg: lighter.7, bg: 234, when: "git"}
-  - {text: "@space@", when: "git"}
-  - {text: "::git_clean::", fg: 91, bg: 235, when: "git"}
+  - "@space@"
   - "@newline@"
-  - {text: "$(date +%H:%M:%S)", fg: tints.3, bold: true}
+  - {text: "\ue0a0::git_branch::", fg: tints.1, when: "git"}
+  - {text: "::git_clean::", fg: neighbors.2, bg: 235, when: "git"}
+  - {text: "@space@", when: "git"}
+  - {text: "::get_pwd::", fg: analogous.1}
+  - "@newline@"
+  - {text: "$(date +%H:%M:%S)", fg: tints.5, bold: true}
   - "@space@"
-  - {text: "❯", fg: tints.3}
+  - {text: "❯", fg: tints.5}
   - "@space@"

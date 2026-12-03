@@ -1,12 +1,11 @@
 # yaml-language-server: $schema=../_/schema/profile.schema.json
 version: 2
 description: "Classic Powerline / one connected ribbon, text labels, no Nerd icons"
-color: "#2427f5"
+color: "#80922f"
 segments:
-  - {text: " ::hostname::", fg: tints.7, bg: base, bold: true}
-  - {text: " ", bg: base}
-  - {text: "\ue0b0", bg: "#202630"}
-  - {text: " ::kube_ns:: ", fg: tints.6, bg: "#202630"}
+  - {text: " ::hostname:: ", fg: tints.7, bg: base, bold: true}
+  - {text: "\ue0b0 ", bg: "#202630"}
+  - {text: "::kube_ns:: ", fg: tints.6, bg: "#202630"}
   - {text: "\ue0b0", fg: "#202630"}
   - {text: " \ue0a0", fg: split.1, when: "git"}
   - {text: "::git_branch::", fg: tints.6, when: "git"}
