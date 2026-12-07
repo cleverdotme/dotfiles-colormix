@@ -1,18 +1,22 @@
 # yaml-language-server: $schema=../_/schema/profile.schema.json
 version: 2
 description: "Classic Powerline / one connected ribbon, text labels, no Nerd icons"
-color: "#80922f"
+color: "#d5be87"
 segments:
-  - {text: " ::hostname:: ", fg: tints.7, bg: base, bold: true}
-  - {text: "\ue0b0 ", bg: "#202630"}
-  - {text: "::kube_ns:: ", fg: tints.6, bg: "#202630"}
-  - {text: "\ue0b0", fg: "#202630"}
-  - {text: " \ue0a0", fg: split.1, when: "git"}
-  - {text: "::git_branch::", fg: tints.6, when: "git"}
-  - {text: "::git_clean::", fg: "#f2cd88", bg: "#202630", when: "git"}
-  - {text: "@newline@", when: "git"}
-  - "::get_pwd::"
+  - "\ue0ba"
+  - {text: " ::hostname:: ", fg: darker.8, bg: base, bold: true}
+  - "\ue0c0  "
+  - {text: "::kube_ctx::", fg: rectangle.1}
+  - " \ue0bd "
+  - {text: "::kube_ns::", fg: mono.6}
+  - {text: " \ue0c2 ", fg: mono.5, when: "git"}
+  - {text: " \ue0a0", fg: mono.0, bg: {follow: previous, invert: true}, when: "git"}
+  - {text: "::git_branch::", fg: {follow: previous}, bg: {follow: previous}, when: "git"}
+  - {text: "::git_clean::", fg: {transforms: [{filter: split, index: 0}, {filter: lighter, index: 9}]}, bg: {follow: previous}, when: "git"}
+  - {text: "\ue0bc", fg: {follow: previous, invert: true}, when: "git"}
+  - "@newline@"
+  - {text: "::get_pwd::", fg: blends2split.8}
   - "@newline@"
   - {text: "! ", fg: "#f28b91", when: "failed"}
-  - {text: "$(date +\"%T\") ", fg: neighbors.7}
-  - {text: "❯", bold: true}
+  - {text: "$(date +\"%T\") ", fg: tints.6}
+  - {text: "❯ ", bold: true}

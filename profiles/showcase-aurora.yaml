@@ -5,7 +5,7 @@ color: "#7dd3c7"
 # Every separator bridges the actual adjacent backgrounds. Conditional Git
 # content stays inside the last, always-present block, so its edges stay valid.
 segments:
-  - {text: "", fg: base}
+  - {text: "", fg: base}
   - {text: "  ", fg: "#14262a", bg: base}
   - {text: "::showcase_user::", fg: "#14262a", bg: base, bold: true}
   - {text: " ", bg: base}

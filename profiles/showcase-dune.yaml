@@ -12,7 +12,7 @@ segments:
   - {text: "", fg: base}
   - {text: "   ", fg: "#6b583e"}
   - {text: "::showcase_project::", fg: "#433c35", bold: true}
-  - {text: "  ", fg: base, when: git}
+  - {text: "  ", fg: base, when: git}
   - {text: "::git_branch::", fg: "#655343", when: git}
   - {text: "::git_clean::", fg: "#9b4719", when: git}
   - "@newline@"

@@ -1,10 +1,6 @@
----
-defcolor: 12
-tui:
-  - text: '::hostname::'
-    bold: "yes"
-    transform:
-      foreground:
-        filter: analogous
-        index: 1
-  - text: '@space@'
+# yaml-language-server: $schema=../_/schema/profile.schema.json
+version: 2
+color: 12
+segments:
+  - {text: "::hostname::", fg: analogous.1, bold: true}
+  - "@space@"

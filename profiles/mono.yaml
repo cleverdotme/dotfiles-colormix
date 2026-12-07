@@ -1,19 +1,19 @@
 # yaml-language-server: $schema=../_/schema/profile.schema.json
 version: 2
-color: 196
+color: "#2427f5"
 segments:
-  - {text: "#get_exit !#", fg: mono.9, bg: tones.0, bold: true}
-  - {text: " ::kube_ctx:: ", fg: tints.8, bg: base}
+  - {text: "#get_exit !#", fg: comp, bold: true, when: "failed"}
+  - {text: "@space@", when: "failed"}
+  - {text: "::kube_ctx:: ", fg: tints.8, bg: mono.0}
   - {text: "\ue0b0", fg: {follow: previous, invert: true}, bg: darker.6}
-  - {text: " ::kube_ns:: ", fg: lighter.10, bg: darker.6}
-  - {text: "\ue0b0", fg: {follow: previous, invert: true}}
-  - "@space@"
+  - {text: " ::kube_ns:: ", fg: lighter.10, bg: darker.6, bold: true}
+  - {text: "\ue0b0 ", fg: {follow: previous, invert: true}}
   - "@space@"
   - "@newline@"
   - {text: "\ue0a0::git_branch::", fg: tints.1, when: "git"}
   - {text: "::git_clean::", fg: neighbors.2, bg: 235, when: "git"}
   - {text: "@space@", when: "git"}
-  - {text: "::get_pwd::", fg: analogous.1}
+  - {text: "::get_username::", fg: analogous.1}
   - "@newline@"
   - {text: "$(date +%H:%M:%S)", fg: tints.5, bold: true}
   - "@space@"
