@@ -5,7 +5,7 @@ color: "#32cfc1"
 segments:
   - {text: "\ue0b6", mode: "normal"}
   - {text: " ::hostname:: ", mode: "normal", fg: mono.0, bg: {follow: previous, invert: true}, bold: true}
-  - {text: "\ue0d6 ", mode: "normal", fg: {follow: previous, invert: true}}
+  - {text: "\ue0c8  ", mode: "normal", fg: {follow: previous, invert: true}}
   - {text: "::kube_ctx::", mode: "normal", fg: blends.4}
   - {text: " \ue0bd ", mode: "normal", fg: "#225432"}
   - {text: "::kube_ns::", mode: "normal", fg: saturate.10}
