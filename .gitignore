@@ -6,3 +6,4 @@
 *.bak
 /ssh.local.yaml
 /ssh.yaml
+/ssh.local.yaml
