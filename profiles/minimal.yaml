@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../_/schema/profile.schema.json
+version: 4
+description: "Host, path and a chevron"
+tags:
+  - "minimal"
+  - "single-line"
+color_variants:
+  - {name: "Default", color: 255, default: true}
+  - {name: "sunny", color: "fff100", default: false}
+  - {name: "bluesky", color: "6fbbf2", default: false}
+segments:
+  - {text: "::hostname::", fg: mono.6}
+  - "@space@"
+  - {text: "::get_pwd::", fg: mono.2}
+  - "@space@"
+  - {text: "❯", fg: comp}
+  - "@space@"

@@ -1,22 +1,24 @@
 # yaml-language-server: $schema=../_/schema/profile.schema.json
-version: 2
+version: 5
 description: "Classic Powerline / one connected ribbon, text labels, no Nerd icons"
-color: "#d5be87"
+color_variants:
+  - {name: "Default", color: "d5be87", default: true}
+  - {name: "muybueno", color: "29bdcd", default: false}
 segments:
-  - "\ue0ba"
-  - {text: " ::hostname:: ", fg: darker.8, bg: base, bold: true}
-  - "\ue0c0  "
-  - {text: "::kube_ctx::", fg: rectangle.1}
-  - " \ue0bd "
-  - {text: "::kube_ns::", fg: mono.6}
-  - {text: " \ue0c2 ", fg: mono.5, when: "git"}
-  - {text: " \ue0a0", fg: mono.0, bg: {follow: previous, invert: true}, when: "git"}
+  - {text: "", fg: {filter: shades, index: 3, palette: {id: "bunting", title: "Painted bunting", role: "shadow2", name: "Deeper shade · inspired"}}}
+  - {text: " ::hostname:: ", fg: {filter: tints, index: 4, palette: {id: "bunting", title: "Painted bunting", role: "highlight2", name: "Lighter tint · inspired"}}, bg: {follow: previous, invert: true}, bold: true}
+  - {text: "  ", fg: {follow: previous, invert: true}}
+  - {text: "::kube_ctx::", fg: {transforms: [{filter: split, index: 1}, {filter: mono, index: 5}], palette: {id: "bunting", title: "Painted bunting", role: "accent2", name: "Green feathers"}}}
+  - "  "
+  - {text: "::kube_ns::", fg: {filter: tints, index: 4, palette: {id: "bunting", title: "Painted bunting", role: "highlight2", name: "Lighter tint · inspired"}}}
+  - {text: "  ", fg: {transforms: [{filter: lighter, index: 6}, {filter: shades, index: 4}], palette: {id: "bunting", title: "Painted bunting", role: "shadow1", name: "Dark feathers"}}, when: "git"}
+  - {text: " ", fg: {filter: tints, index: 4, palette: {id: "bunting", title: "Painted bunting", role: "highlight2", name: "Lighter tint · inspired"}}, bg: {follow: previous, invert: true}, when: "git"}
   - {text: "::git_branch::", fg: {follow: previous}, bg: {follow: previous}, when: "git"}
-  - {text: "::git_clean::", fg: {transforms: [{filter: split, index: 0}, {filter: lighter, index: 9}]}, bg: {follow: previous}, when: "git"}
-  - {text: "\ue0bc", fg: {follow: previous, invert: true}, when: "git"}
+  - {text: "::git_clean::", fg: {transforms: [{filter: split, index: 1}, {filter: mono, index: 5}], palette: {id: "bunting", title: "Painted bunting", role: "accent2", name: "Green feathers"}}, bg: {follow: previous}, when: "git"}
+  - {text: "", fg: {follow: previous, invert: true}, when: "git"}
   - "@newline@"
-  - {text: "::get_pwd::", fg: blends2split.8}
+  - {text: "::get_pwd::", fg: {transforms: [{filter: blends2split, index: 12}, {filter: lighter, index: 3}], palette: {id: "bunting", title: "Painted bunting", role: "accent1", name: "Red feathers"}}}
   - "@newline@"
-  - {text: "! ", fg: "#f28b91", when: "failed"}
-  - {text: "$(date +\"%T\") ", fg: tints.6}
+  - {text: "! ", fg: {transforms: [{filter: split, index: 1}, {filter: tints, index: 3}], palette: {id: "bunting", title: "Painted bunting", role: "highlight1", name: "Pale green"}}, when: "failed"}
+  - {text: "$(date +\"%T\") ", fg: {filter: tints, index: 4, palette: {id: "bunting", title: "Painted bunting", role: "highlight2", name: "Lighter tint · inspired"}}}
   - {text: "❯ ", bold: true}

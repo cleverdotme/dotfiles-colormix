@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../_/schema/profile.schema.json
 version: 2
+color: "146da3"
 segments:
   - {text: "#get_exit !#", fg: triadic.1, bold: true}
   - {text: "[", fg: 242}

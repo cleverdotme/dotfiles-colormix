@@ -1,17 +1,17 @@
 # yaml-language-server: $schema=../_/schema/profile.schema.json
 version: 3
 description: "Classic Powerline / one connected ribbon, text labels, no Nerd icons"
-color: "#32cfc1"
+color: "32cfc2"
 segments:
   - {text: "\ue0b6", mode: "normal"}
   - {text: " ::hostname:: ", mode: "normal", fg: mono.0, bg: {follow: previous, invert: true}, bold: true}
   - {text: "\ue0d1  ", mode: "normal", fg: {follow: previous, invert: true}}
   - {text: "::kube_ctx::", mode: "normal", fg: blends.4}
-  - {text: " \ue0bd ", mode: "normal", fg: "#225432"}
+  - {text: " \ue0bd ", mode: "normal", fg: "225432"}
   - {text: "::kube_ns::", mode: "normal", fg: saturate.10}
-  - {text: " \ue0d7", mode: "normal", fg: "#213c54", when: "git"}
-  - {text: " \ue0a0", mode: "normal", fg: "#ffffff", bg: "#213c54", when: "git"}
-  - {text: "::git_branch::", mode: "normal", fg: "#ffffff", bg: "#213c54", when: "git"}
+  - {text: " \ue0d7", mode: "normal", fg: "213c54", when: "git"}
+  - {text: " \ue0a0", mode: "normal", fg: "ffffff", bg: "213c54", when: "git"}
+  - {text: "::git_branch::", mode: "normal", fg: "ffffff", bg: "213c54", when: "git"}
   - {text: "\ue0b4", mode: "normal", fg: {follow: previous, invert: true}, when: "git"}
   - {text: "::git_clean::", fg: neighbors.8, bg: {follow: previous}, when: "git"}
   - {text: "@newline@", mode: "normal"}

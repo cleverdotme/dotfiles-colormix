@@ -1,5 +1,8 @@
 # yaml-language-server: $schema=../_/schema/profile.schema.json
-version: 2
+version: 4
+color_variants:
+  - {name: "Default", color: 255, default: true}
+  - {name: "porpol", color: "840085", default: false}
 segments:
   - {text: "#get_exit !#", fg: triadic.1, bold: true}
   - {text: "[", fg: 242}
@@ -13,7 +16,7 @@ segments:
   - {text: "::git_branch::", fg: blends.3, bg: 234}
   - {text: "::git_clean::", fg: blends.3, bg: 235}
   - "@newline@"
-  - {text: "$(date +%H:%M:%S)", fg: 240, bold: true}
+  - {text: "::time::", fg: 240, bold: true}
   - "@space@"
   - {text: "❯", fg: blends.14}
   - "@space@"

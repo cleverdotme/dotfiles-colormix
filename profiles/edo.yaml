@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../_/schema/profile.schema.json
+version: 4
+color_variants:
+  - {name: "Default", color: 75, default: true}
+  - {name: "green", color: "64ff00", default: false}
+  - {name: "other", color: "4644ff", default: false}
+segments:
+  - {text: " ::get_username::", fg: "d2913d"}
+  - "@space@"
+  - {text: "", fg: darker.7}
+  - {text: " ::get_pwd:: ", fg: blends.6, bg: {follow: previous, invert: true}}
+  - {text: "", fg: {follow: previous, invert: true}}
+  - "@newline@"
+  - {text: "::time::", fg: "9effe4"}
+  - "@space@"
+  - {text: ". ", fg: "c46dff"}
